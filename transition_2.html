@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transition Demo</title>
+    <style>
+        .container {
+            margin: 100px;
+        }
+
+        .circle,
+        .circle0,
+        .circle1,
+        .circle2,
+        .circle3,
+        .circle4,
+        .circle5 {
+            width: 30px;
+            height: 30px;
+            margin: 10px;
+            border-radius: 50%;
+        }
+
+        .container:hover .circle,
+        .container:hover .circle0,
+        .container:hover .circle1,
+        .container:hover .circle2,
+        .container:hover .circle3,
+        .container:hover .circle4,
+        .container:hover .circle5 {
+            transform: translateX(200px);
+        }
+
+        /* .circle {
+            background-color: gray;
+            transition: all 1.5s linear;
+        } */
+
+        .circle0 {
+            background-color: paleturquoise;
+            transition: all 1.5s linear;
+        }
+
+        .circle1 {
+            background: lightblue;
+            transition: all 1.5s ease;
+        }
+
+        .circle2 {
+            background: lightgreen;
+            transition: all 1.5s ease-in;
+        }
+
+        .circle3 {
+            background: lightpink;
+            transition: all 1.5s ease-out;
+        }
+
+        .circle4 {
+            background: lightseagreen;
+            transition: all 1.5s ease-in-out;
+        }
+
+        /* .circle5 {
+            background: lightgoldenrodyellow;
+            transition: all 1.5s cubic-bezier(0.1, 0.7, 1.0, 0.1);
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="circle0"></div>
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        <div class="circle3"></div>
+        <div class="circle4"></div>
+        <div class="circle5"></div>
+    </div>
+</body>
+
+</html>

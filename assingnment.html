@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <style>
+        /*universal selector*/
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /*element selector*/
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+
+        /*class selector*/
+        .Fruit,
+        .Vegetable {
+            color: green;
+            text-decoration: underline;
+        }
+
+        .Vegetable {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        /*id selector*/
+        #FruitList,
+        #VegetableList {
+            list-style-type: square;
+            margin-bottom: 20px;
+        }
+
+        /*descendant selector*/
+        ul li {
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        /*child selector*/
+        div > h2 {
+            font-style: italic;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1><u>CSS Selector Assignment</u></h1>
+    <div>
+        <h2 class="Fruit">Fruit</h2>
+        <ul id="FruitList">
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Orange</li>
+        </ul>
+        <h2 class="Vegetable">Vegetable</h2>
+        <ul id="VegetableList">
+            <li>Carrot</li>
+            <li>Broccoli</li>
+            <li>Spinach</li>
+        </ul>
+        <p><strong>Note:</strong> Fruits are sweet and fleshy, while vegetables are more savory and less sweet.</p>
+    </div>
+    <footer>Aayush Kumar</footer>
+</body>
+
+</html>
